@@ -1,0 +1,12 @@
+{
+  "pages": [
+    { "path": "pages/dashboard", "style": { "navigationBarTitleText": "课业日程", "enablePullDownRefresh": true } },
+    { "path": "pages/auth", "style": { "navigationBarTitleText": "课业日程" } },
+    { "path": "pages/editor", "style": { "navigationBarTitleText": "课业任务" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#f6f7fb",
+    "backgroundColor": "#f6f7fb"
+  }
+}

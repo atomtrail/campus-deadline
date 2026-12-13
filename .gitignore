@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# uni-app build outputs
+unpackage/
+dist/
+
+# local backend data (sqlite db)
+server/data/
+
+# caches
+.vite/
+
+# logs
+*.log
