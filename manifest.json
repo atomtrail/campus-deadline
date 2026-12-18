@@ -2,8 +2,8 @@
     "name" : "课业日程",
     "appid" : "__UNI__65E770F",
     "description" : "校园作业与考试截止时间管理",
-    "versionName" : "1.0.0",
-    "versionCode" : "100",
+    "versionName" : "1.0.1",
+    "versionCode" : "101",
     "vueVersion" : "3",
     "h5" : {
         "devServer" : {

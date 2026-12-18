@@ -190,7 +190,7 @@ function handleAction(action, data, authorization) {
       requireTask(queries.complete.run(Number(data.completed), userId, taskId(data.id)).changes)
       return {}
     case 'delete':
-      queries.delete.run(userId, taskId(data.id))
+      requireTask(queries.delete.run(userId, taskId(data.id)).changes)
       return {}
     default:
       fail(400, 'INVALID_ACTION', '不支持此操作')
